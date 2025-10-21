@@ -1,29 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\",
+  "WorkspaceRootPath": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\abra\u00E3ovictorsantosde\\documents\\projetos\\trabalho\\dip\\exemplocorreto\\servicowhatapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\ocp\\exemploerrado\\servicomsgerrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:ocp\\exemploerrado\\servicomsgerrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\trabalho.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:trabalho.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\dip\\exemplocorreto\\servicowhatapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:dip\\exemplocorreto\\servicowhatapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\abra\u00E3ovictorsantosde\\documents\\projetos\\trabalho\\dip\\exemplocorreto\\controladordemenssagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\dip\\exemplocorreto\\controladordemenssagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:dip\\exemplocorreto\\controladordemenssagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\abra\u00E3ovictorsantosde\\documents\\projetos\\trabalho\\dip\\exemploerrado\\servicowpperrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\dip\\exemploerrado\\servicowpperrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:dip\\exemploerrado\\servicowpperrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\abra\u00E3ovictorsantosde\\documents\\projetos\\trabalho\\dip\\exemploerrado\\controladordemessagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\dip\\exemploerrado\\controladordemessagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:dip\\exemploerrado\\controladordemessagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\abra\u00E3ovictorsantosde\\documents\\projetos\\trabalho\\dip\\exemplocorreto\\iserviconotificao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\dip\\exemplocorreto\\iserviconotificao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:dip\\exemplocorreto\\iserviconotificao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\abra\u00E3ovictorsantosde\\documents\\projetos\\trabalho\\dip\\exemplocorreto\\servicosms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|c:\\users\\mathe\\documents\\github\\trabalho\\dip\\exemplocorreto\\servicosms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0260AD22-9ACD-4F93-9883-1FA916F5AB1F}|Trabalho.csproj|solutionrelative:dip\\exemplocorreto\\servicosms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -34,182 +42,77 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 35,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0504ff91-9d61-11d0-a794-00a0c9110051}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:138:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:141:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:140:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:154:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:153:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:152:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:151:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:150:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:149:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:147:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:144:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{f4fc5ff1-28ef-4b04-ad02-6b298310ccc7}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ServicoWppErrado.cs",
-              "DocumentMoniker": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploErrado\\ServicoWppErrado.cs",
-              "RelativeDocumentMoniker": "DIP\\ExemploErrado\\ServicoWppErrado.cs",
-              "ToolTip": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploErrado\\ServicoWppErrado.cs",
-              "RelativeToolTip": "DIP\\ExemploErrado\\ServicoWppErrado.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ServicoMsgErrado.cs",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\OCP\\ExemploErrado\\ServicoMsgErrado.cs",
+              "RelativeDocumentMoniker": "OCP\\ExemploErrado\\ServicoMsgErrado.cs",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\OCP\\ExemploErrado\\ServicoMsgErrado.cs",
+              "RelativeToolTip": "OCP\\ExemploErrado\\ServicoMsgErrado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T16:18:22.681Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ControladorDeMessagem.cs",
-              "DocumentMoniker": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploErrado\\ControladorDeMessagem.cs",
-              "RelativeDocumentMoniker": "DIP\\ExemploErrado\\ControladorDeMessagem.cs",
-              "ToolTip": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploErrado\\ControladorDeMessagem.cs",
-              "RelativeToolTip": "DIP\\ExemploErrado\\ControladorDeMessagem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T16:16:55.569Z",
+              "WhenOpened": "2025-10-21T17:58:14.715Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ControladorDeMenssagem.cs",
-              "DocumentMoniker": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
-              "RelativeDocumentMoniker": "DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
-              "ToolTip": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
-              "RelativeToolTip": "DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T16:13:11.168Z",
+              "Title": "Trabalho",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\Trabalho.csproj",
+              "RelativeDocumentMoniker": "Trabalho.csproj",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\Trabalho.csproj",
+              "RelativeToolTip": "Trabalho.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T17:57:57.121Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "ServicoWppErrado.cs",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploErrado\\ServicoWppErrado.cs",
+              "RelativeDocumentMoniker": "DIP\\ExemploErrado\\ServicoWppErrado.cs",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploErrado\\ServicoWppErrado.cs",
+              "RelativeToolTip": "DIP\\ExemploErrado\\ServicoWppErrado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:18:22.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ControladorDeMessagem.cs",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploErrado\\ControladorDeMessagem.cs",
+              "RelativeDocumentMoniker": "DIP\\ExemploErrado\\ControladorDeMessagem.cs",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploErrado\\ControladorDeMessagem.cs",
+              "RelativeToolTip": "DIP\\ExemploErrado\\ControladorDeMessagem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:16:55.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ControladorDeMenssagem.cs",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
+              "RelativeDocumentMoniker": "DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
+              "RelativeToolTip": "DIP\\ExemploCorreto\\ControladorDeMenssagem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:13:11.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ServicoWhatApp.cs",
-              "DocumentMoniker": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\ServicoWhatApp.cs",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\ServicoWhatApp.cs",
               "RelativeDocumentMoniker": "DIP\\ExemploCorreto\\ServicoWhatApp.cs",
-              "ToolTip": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\ServicoWhatApp.cs",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\ServicoWhatApp.cs",
               "RelativeToolTip": "DIP\\ExemploCorreto\\ServicoWhatApp.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -218,43 +121,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "ServicoSms.cs",
-              "DocumentMoniker": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\ServicoSms.cs",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\ServicoSms.cs",
               "RelativeDocumentMoniker": "DIP\\ExemploCorreto\\ServicoSms.cs",
-              "ToolTip": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\ServicoSms.cs",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\ServicoSms.cs",
               "RelativeToolTip": "DIP\\ExemploCorreto\\ServicoSms.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T16:09:21.686Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-21T16:09:21.686Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "IServicoNotificao.cs",
-              "DocumentMoniker": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\IServicoNotificao.cs",
+              "DocumentMoniker": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\IServicoNotificao.cs",
               "RelativeDocumentMoniker": "DIP\\ExemploCorreto\\IServicoNotificao.cs",
-              "ToolTip": "C:\\Users\\Abra\u00E3oVictorSantosde\\Documents\\Projetos\\Trabalho\\DIP\\ExemploCorreto\\IServicoNotificao.cs",
+              "ToolTip": "C:\\Users\\mathe\\Documents\\GitHub\\trabalho\\DIP\\ExemploCorreto\\IServicoNotificao.cs",
               "RelativeToolTip": "DIP\\ExemploCorreto\\IServicoNotificao.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T16:08:22.209Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+              "WhenOpened": "2025-10-21T16:08:22.209Z"
             }
           ]
         }
